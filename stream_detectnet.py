@@ -75,7 +75,7 @@ if __name__ == '__main__':
     
     # Start server
     server = HTTPServer(('0.0.0.0', 8080), StreamingHandler)
-    print("Streaming detectnet at http://10.163.1.173:8080/stream")
+    print("Streaming detectnet at http://<nano_ip>:8080/stream")
     print("Press Ctrl+C to stop")
     
     try:
