@@ -62,10 +62,10 @@ sudo apt install xauth x11-apps
 ### 5. Test SSH Connection
 On your local machine:
 ```bash
-ssh -X -v ordun@<nano_ip_address>
+ssh -X -v user@<nano_ip_address>
 ```
 
-Replace `ordun` with your actual username on the Nano.
+Replace `user` with your actual username on the Nano.
 
 ### 6. Verify X11 Forwarding (Optional)
 In the SSH session on the Nano:
@@ -81,7 +81,7 @@ xeyes  # Test X11 app
 **Setup:**
 ```bash
 # SSH with X11 forwarding
-ssh -X ordun@<nano_ip>
+ssh -X user@<nano_ip>
 
 # In SSH session, run detectnet
 cd jetson-inference/build/aarch64/bin
@@ -112,7 +112,7 @@ cd jetson-inference/build/aarch64/bin
 **Setup:**
 ```bash
 # SSH to Jetson Nano
-ssh ordun@<nano_ip>
+ssh user@<nano_ip>
 
 # Copy and run streaming script
 python3 stream_detectnet.py
@@ -146,10 +146,10 @@ The `stream_detectnet.py` script:
 
 ```bash
 # Copy script to Nano
-scp stream_detectnet.py ordun@<nano_ip>:~/
+scp stream_detectnet.py user@<nano_ip>:~/
 
 # Run on Nano
-ssh ordun@<nano_ip>
+ssh user@<nano_ip>
 python3 stream_detectnet.py
 
 # View stream
