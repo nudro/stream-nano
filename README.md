@@ -2,6 +2,8 @@
 
 This project demonstrates how to run object detection on a Jetson Nano and view the results remotely from a local Linux machine via SSH.
 
+![Architecture Diagram](diagram.png)
+
 ## Goal
 
 SSH into your Jetson Nano from a local Linux machine and stream object detection results over HTTP to view in a web browser.
